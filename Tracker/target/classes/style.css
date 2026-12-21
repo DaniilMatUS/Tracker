@@ -1,0 +1,36 @@
+.root {
+    -fx-font-family: "Segoe UI", "System";
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: #121318;
+}
+
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #2a2d3a;
+    -fx-background-radius: 6;
+}
+
+.text-field:focused {
+    -fx-border-color: #4d6bfe;
+    -fx-border-radius: 10;
+}
+
+.progress-bar .track {
+    -fx-background-color: #1e2029;
+    -fx-background-radius: 6;
+}
+
+.progress-bar .bar {
+    -fx-background-color: linear-gradient(to right, #4d6bfe, #7c9cff);
+    -fx-background-radius: 6;
+    -fx-background-insets: 0;
+}
